@@ -1,0 +1,20 @@
+[
+  {
+    "id": "jd-001",
+    "title": "Finance Analyst",
+    "raw_content": "We are looking for a Finance Analyst with strong analytical skills, a background in accounting or finance, and preferably an English certificate (TOEIC/IELTS). A Master's degree is a plus. Responsibilities include budget planning, financial reporting, and cost analysis.",
+    "employee_type_name": "Finance"
+  },
+  {
+    "id": "jd-002",
+    "title": "Backend Developer (IT)",
+    "raw_content": "Seeking a Backend Developer with at least 3 years of relevant work experience in software development. Strong knowledge of Python or Node.js required. English communication skills (certificate preferred) is a plus for working with international clients.",
+    "employee_type_name": "IT"
+  },
+  {
+    "id": "jd-003",
+    "title": "HR Generalist",
+    "raw_content": "HR Generalist role covering recruitment, onboarding, and employee relations. Experience with HR systems and good communication skills required.",
+    "employee_type_name": "HR"
+  }
+]
